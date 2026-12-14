@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cabingaban - My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WELCOME PAGE -->
+<div id="welcome-page">
+  <div class="welcome-card">
+    <h1>Welcome to My Portfolio</h1>
+    <p>
+      Hi! I'm Cabingban Lance Marion M.
+      Click below to explore my works, education,
+      skills, and background.
+    </p>
+    <button class="enter-btn" onclick="enterPortfolio()">
+      Enter Me
+    </button>
+  </div>
+</div>
+
+<!-- 3D CUBE LOADING SCREEN -->
+<div id="loading-screen">
+  <div class="wrapper-grid">
+    <div class="cube"><div class="face face-front">L</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">O</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">A</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">D</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">I</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">N</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+    <div class="cube"><div class="face face-front">G</div><div class="face face-back"></div><div class="face face-right"></div><div class="face face-left"></div><div class="face face-top"></div><div class="face face-bottom"></div></div>
+  </div>
+</div>
+
+<!-- PORTFOLIO PAGE -->
+<div id="portfolio-page">
+
+  <button id="nav-toggle-btn" class="nav-toggle-btn"
+    onclick="toggleNavbar()" aria-label="Toggle Navigation">
+    <span id="nav-toggle-icon">☰</span>
+    <span>Menu</span>
+  </button>
+
+  <div id="nav-backdrop" class="nav-backdrop"
+    onclick="closeNavbar()"></div>
+
+  <!-- SIDEBAR -->
+  <nav class="navbar collapsed" id="sidebar-nav">
+    <div class="nav-header-row">
+      <div class="logo-circle">
+        <img src="mylogo.jpg" alt="My Logo">
+        <span>My Portfolio</span>
+      </div>
+      <button class="close-nav-btn" onclick="closeNavbar()">✕</button>
+    </div>
+
+    <ul>
+      <li><a href="#about" class="nav-link active" onclick="showSection('about',this); return false;">About Me</a></li>
+      <li><a href="#learn" class="nav-link" onclick="showSection('learn',this); return false;">Education</a></li>
+      <li><a href="#skills" class="nav-link" onclick="showSection('skills',this); return false;">Skills</a></li>
+      <li><a href="#experience" class="nav-link" onclick="showSection('experience',this); return false;">Work Experience</a></li>
+      <li><a href="#achievements" class="nav-link" onclick="showSection('achievements',this); return false;">Achievements</a></li>
+      <li><a href="#multimedia" class="nav-link" onclick="showSection('multimedia',this); return false;">Multimedia</a></li>
+    </ul>
+
+    <label class="switch" title="Toggle Dark/Light Mode">
+      <input type="checkbox" id="theme-toggle" checked onchange="toggleTheme()">
+      <span class="slider"></span>
+    </label>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="portfolio-container" id="portfolio-container">
+
+    <!-- ABOUT ME -->
+    <section class="tab-content active" id="about">
+      <div class="card profile">
+        <img src="profile.jpg" alt="My Profile Picture">
+        <h3>Hi! I'm Cabingban Lance Marion M.</h3>
+        <p>
+          I am a student of AISAT who is passionate about
+          learning new things and improving my skills.
+          I enjoy exploring technology, creating projects,
+          and working toward my dreams.
+        </p>
+        <hr>
+        <h4>Goal</h4>
+        <p>
+          To become successful in my chosen career,
+          continue learning, and help my family.
+        </p>
+        <hr>
+        <h4>Contact Info</h4>
+        <p>
+          <strong>Email:</strong> lancecabingaban@yahoo.com<br>
+          <strong>Instagram:</strong> @lanceshoo
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="tab-content" id="learn">
+      <div class="card">
+        <h2>Education</h2>
+        <p>
+          <strong>College Student:</strong>
+          Asian Institute of Science and Technology (AISAT)<br>
+          <strong>Course:</strong>
+          Bachelor of Science in Computer Science<br>
+          <strong>High School:</strong>
+          Balas Buco Sta. Maria National High School
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="tab-content" id="skills">
+      <div class="card">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h4>Process Orientation</h4>
+            <p>Strong process orientation, good organizational skills, and keen attention to detail.</p>
+          </div>
+          <div class="skill-box">
+            <h4>Time Management</h4>
+            <p>Strong time management skills to ensure all work is completed by the end of the shift.</p>
+          </div>
+          <div class="skill-box">
+            <h4>Decision Making</h4>
+            <p>Sharp decision-making skills, particularly when working under pressure.</p>
+          </div>
+          <div class="skill-box">
+            <h4>Technical Skills</h4>
+            <p>Knowledge of using tools for inspection and minor repairs.</p>
+          </div>
+          <div class="skill-box">
+            <h4>Problem Solving</h4>
+            <p>Excellent critical thinking and problem-solving ability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="tab-content" id="experience">
+      <div class="card">
+        <h2>Work Experience</h2>
+
+        <div class="exp-item">
+          <h4>Production Trainer</h4>
+          <strong>EPSON PRECISION PHILS., INC.</strong>
+          <p>Lima Technology Center, SEPZ Lipa City, Batangas</p>
+          <span class="date">October 2021 - August 2025</span>
+
+          <ul class="custom-list">
+            <li>Assists in developing new training methods.</li>
+            <li>Works independently within established procedures associated with specific job functions.</li>
+            <li>Provides quality training materials, train-the-trainer support, and evaluation techniques.</li>
+            <li>Analyzes processes and data to determine training needs and develop materials.</li>
+          </ul>
+
+          <!-- BEST TRAINER SPEECH PHOTO -->
+          <div class="speech-card">
+            <h4>Best Trainer Speech</h4>
+            <img src="trainer-speech.jpg"
+                 alt="Best Trainer Speech at Epson"
+                 class="speech-img">
+            <p class="speech-caption">
+              Delivering my speech as a Best Trainer at Epson Precision Phils., Inc.
+            </p>
+          </div>
+        </div>
+
+        <hr>
+
+        <div class="exp-item">
+          <h4>Freeman Production Operator</h4>
+          <strong>EPSON PRECISION PHILS., INC.</strong>
+          <p>Lima Technology Center, SEPZ Lipa City, Batangas</p>
+          <span class="date">September 2018 - September 2021</span>
+          <ul class="custom-list">
+            <li>Operated production machinery.</li>
+            <li>Monitored progress in an assigned area of a production line.</li>
+            <li>Complied with safety and quality standards.</li>
+            <li>Coordinated with previous and next production lines.</li>
+            <li>Troubleshot, repaired, and maintained assigned equipment.</li>
+            <li>Reported equipment breakdowns.</li>
+          </ul>
+          <img src="freeman.jpg" alt="Freeman Production Operator at Epson" class="exp-img">
+        </div>
+
+        <hr>
+
+        <div class="exp-item">
+          <h4>Production Operator</h4>
+          <strong>EPSON PRECISION PHILS., INC.</strong>
+          <p>Lima Technology Center, SEPZ Lipa City, Batangas</p>
+          <span class="date">February 2017 - September 2018</span>
+          <ul class="custom-list">
+            <li>Set up machines to start production cycles.</li>
+            <li>Controlled and adjusted machine settings.</li>
+            <li>Fed raw materials or parts into semi-automated machines.</li>
+            <li>Inspected parts using precision and measuring tools.</li>
+            <li>Tested machine operations periodically.</li>
+            <li>Fixed issues that occurred during shifts.</li>
+            <li>Checked output for machine-related mistakes or defects.</li>
+            <li>Maintained records of approved and defective units or final products.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="tab-content" id="achievements">
+      <div class="card">
+        <h2>Achievements</h2>
+        <div class="achievement-layout">
+          <div class="achievement-gallery">
+            <div class="achievement-card-media">
+              <img src="best-trainer.jpg" alt="Best Trainer Photo at Epson" class="achievement-img">
+              <span class="media-caption">Best Trainer Photo</span>
+            </div>
+            <div class="achievement-card-media">
+              <img src="best-trainer-cert.jpg" alt="Best Trainer Certificate at Epson" class="achievement-img">
+              <span class="media-caption">Best Trainer Certificate</span>
+            </div>
+          </div>
+
+          <div class="exp-item achievement-details">
+            <h4>Best Trainer Award</h4>
+            <strong>EPSON PRECISION PHILS., INC.</strong>
+            <p>
+              Recognized as Best Trainer for demonstrating outstanding
+              dedication, leadership, and excellence in coaching production
+              operators and maintaining high quality standards on the line.
+            </p>
+            <p>
+              This recognition highlights my commitment to designing
+              effective training materials, evaluating trainee performance,
+              and ensuring every new operator gains the technical skills
+              and safety awareness needed to succeed in daily manufacturing
+              operations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section class="tab-content" id="multimedia">
+      <div class="card">
+        <h2>Multimedia & Hobbies</h2>
+        <h4>Featured Video</h4>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/jmjjfycSMEQ"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <hr>
+        <h4>My Hobbies</h4>
+        <ul class="custom-list">
+          <li><strong>Watching Anime:</strong> Exploring different genres, art styles, and storytelling.</li>
+          <li><strong>Playing Online Games:</strong> Developing strategic thinking and coordination with friends.</li>
+          <li><strong>Digital Exploration:</strong> Editing photos/videos and testing new web designs.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
